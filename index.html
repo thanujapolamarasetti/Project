@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Task Manager (Static Preview)</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+
+    .warning-banner {
+      background-color: #ffebee;
+      color: #c62828;
+      border: 1px solid #ef5350;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    button {
+      padding: 8px 16px;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      background: #f5f5f5;
+      margin: 5px 0;
+      padding: 10px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="warning-banner">
+    ⚠️ STATIC PREVIEW MODE: Node.js is not installed on this system.<br>
+    The backend server is NOT running. Login and Task features are disabled.
+  </div>
+
+  <h2>Full Stack Task Manager</h2>
+
+  <button onclick="login()">Login</button>
+  <button onclick="addTask()">Add Task</button>
+
+  <h3>Tasks</h3>
+  <ul id="tasks">
+    <li>Sample Task 1 (Static)</li>
+    <li>Sample Task 2 (Static)</li>
+  </ul>
+
+  <script>
+    function login() {
+      alert("Login functionality requires a running Node.js server.");
+    }
+
+    function addTask() {
+      alert("Adding tasks requires a running Node.js server.");
+    }
+  </script>
+
+</body>
+
+</html>
